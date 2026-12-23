@@ -362,6 +362,18 @@ body {
   text-align: left;
 }
 
+.data-fiscal {
+  display: inline-block;
+  line-height: 0;
+}
+
+.data-fiscal img {
+  width: 55px;
+  height: auto;
+  border-radius: 3px;
+  background: #fff;
+}
+
 .btn-arrepentimiento {
   text-transform: none;
 }
